@@ -5,7 +5,8 @@ updates:
     groups:
       kotlin:
         patterns:
-          - "org.jetbrains.kotlin*"
+          - "jvm"
+          - "plugin.spring"
     schedule:
       interval: "daily"
       time: "17:00"
