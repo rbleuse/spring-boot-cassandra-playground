@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: "gradle"
     directory: "/"
+    groups:
+      kotlin:
+        patterns:
+          - "org.jetbrains.kotlin*"
     schedule:
       interval: "daily"
       time: "17:00"
